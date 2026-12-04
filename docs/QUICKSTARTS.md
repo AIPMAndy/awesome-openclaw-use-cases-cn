@@ -2,8 +2,8 @@
 
 > 自动生成文件，请勿手工编辑。
 
-- 生成时间: 2026-12-02 23:55:57 UTC
-- 索引时间: 2026-12-02 23:55:56 UTC
+- 生成时间: 2026-12-04 02:53:14 UTC
+- 索引时间: 2026-12-04 02:53:13 UTC
 - TopN: 20
 - 实际输出: 20
 - 排序规则: score=0.55*source_confidence+0.45*reproducibility_score-risk_penalty(low=0,medium=8,high=16)
