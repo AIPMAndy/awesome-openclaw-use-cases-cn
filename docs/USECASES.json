@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 02:53:13 UTC",
+  "generated_at": "2026-12-05 10:16:23 UTC",
   "scoring_model": {
     "license_status": "explicit_license | missing_explicit_license",
     "source_confidence": "0-100, based on source license presence + heading quality + risk penalty",
