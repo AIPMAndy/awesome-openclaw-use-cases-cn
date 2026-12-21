@@ -47,6 +47,7 @@ Most people don't struggle with "Is OpenClaw powerful?" — they struggle with:
 |------|-------------|---------|
 | [Content Repurpose](usecases/content-repurpose.md) | One long article → multi-platform content (Twitter, blog, etc.) | CLI / Chat |
 | [AI Research Digest](usecases/ai-research-digest.md) | Auto-fetch + summarize + push daily industry updates | Multi |
+| [Recover an Existing Video Job (Chinese)](usecases/maestro-video-task-recovery.md) | Retrieve the render by its original task ID | OpenClaw CLI / Chat |
 
 ### 📊 Productivity
 
