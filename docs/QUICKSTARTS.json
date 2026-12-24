@@ -1,0 +1,869 @@
+{
+  "generated_at": "2026-12-23 08:23:23 UTC",
+  "source_generated_at": "2026-12-23 08:23:22 UTC",
+  "top_n": 20,
+  "selected_count": 20,
+  "ranking_formula": "score=0.55*source_confidence+0.45*reproducibility_score-risk_penalty(low=0,medium=8,high=16)",
+  "quickstarts": [
+    {
+      "rank": 1,
+      "source": "A",
+      "path": "usecases/custom-morning-brief.md",
+      "title": "Custom Morning Brief",
+      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/custom-morning-brief.md",
+      "category": "效率自动化",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Python",
+          "Webhook",
+          "任务调度",
+          "通知渠道"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 效率自动化 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "source": "A",
+      "path": "usecases/daily-reddit-digest.md",
+      "title": "Daily Reddit Digest",
+      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/daily-reddit-digest.md",
+      "category": "效率自动化",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Python",
+          "Webhook",
+          "任务调度",
+          "通知渠道"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 效率自动化 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "source": "A",
+      "path": "usecases/dynamic-dashboard.md",
+      "title": "Dynamic Dashboard with Sub-agent Spawning",
+      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/dynamic-dashboard.md",
+      "category": "开发运维",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Bash",
+          "Python",
+          "Cron",
+          "日志监控"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 开发运维 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "source": "A",
+      "path": "usecases/family-calendar-household-assistant.md",
+      "title": "Family Calendar Aggregation & Household Assistant",
+      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/family-calendar-household-assistant.md",
+      "category": "效率自动化",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Python",
+          "Webhook",
+          "任务调度",
+          "通知渠道"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 效率自动化 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "source": "A",
+      "path": "usecases/health-symptom-tracker.md",
+      "title": "Health & Symptom Tracker",
+      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/health-symptom-tracker.md",
+      "category": "开发运维",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Bash",
+          "Python",
+          "Cron",
+          "日志监控"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 开发运维 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 6,
+      "source": "A",
+      "path": "usecases/hf-papers-research-discovery.md",
+      "title": "HF Papers Research Discovery",
+      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/hf-papers-research-discovery.md",
+      "category": "学习知识",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Markdown",
+          "Embedding/RAG",
+          "向量检索",
+          "定时归档"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 学习知识 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 7,
+      "source": "A",
+      "path": "usecases/knowledge-base-rag.md",
+      "title": "Personal Knowledge Base (RAG)",
+      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/knowledge-base-rag.md",
+      "category": "学习知识",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Markdown",
+          "Embedding/RAG",
+          "向量检索",
+          "定时归档"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 学习知识 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 8,
+      "source": "A",
+      "path": "usecases/local-crm-framework.md",
+      "title": "Local CRM Framework with DenchClaw",
+      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/local-crm-framework.md",
+      "category": "效率自动化",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Python",
+          "Webhook",
+          "任务调度",
+          "通知渠道"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 效率自动化 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 9,
+      "source": "A",
+      "path": "usecases/multi-channel-assistant.md",
+      "title": "Multi-Channel Personal Assistant",
+      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/multi-channel-assistant.md",
+      "category": "效率自动化",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Python",
+          "Webhook",
+          "任务调度",
+          "通知渠道"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 效率自动化 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 10,
+      "source": "A",
+      "path": "usecases/multi-source-tech-news-digest.md",
+      "title": "Multi-Source Tech News Digest",
+      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/multi-source-tech-news-digest.md",
+      "category": "效率自动化",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Python",
+          "Webhook",
+          "任务调度",
+          "通知渠道"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 效率自动化 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 11,
+      "source": "A",
+      "path": "usecases/n8n-workflow-orchestration.md",
+      "title": "OpenClaw + n8n Workflow Orchestration",
+      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/n8n-workflow-orchestration.md",
+      "category": "开发运维",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Bash",
+          "Python",
+          "Cron",
+          "日志监控"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 开发运维 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 12,
+      "source": "A",
+      "path": "usecases/overnight-mini-app-builder.md",
+      "title": "Goal-Driven Autonomous Tasks",
+      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/overnight-mini-app-builder.md",
+      "category": "效率自动化",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Python",
+          "Webhook",
+          "任务调度",
+          "通知渠道"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 效率自动化 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 13,
+      "source": "A",
+      "path": "usecases/personal-crm.md",
+      "title": "Personal CRM with Automatic Contact Discovery",
+      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/personal-crm.md",
+      "category": "效率自动化",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Python",
+          "Webhook",
+          "任务调度",
+          "通知渠道"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 效率自动化 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 14,
+      "source": "A",
+      "path": "usecases/phone-based-personal-assistant.md",
+      "title": "Phone-Based Personal Assistant",
+      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/phone-based-personal-assistant.md",
+      "category": "效率自动化",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Python",
+          "Webhook",
+          "任务调度",
+          "通知渠道"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 效率自动化 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 15,
+      "source": "A",
+      "path": "usecases/self-healing-home-server.md",
+      "title": "Self-Healing Home Server & Infrastructure Management",
+      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/self-healing-home-server.md",
+      "category": "开发运维",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Bash",
+          "Python",
+          "Cron",
+          "日志监控"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 开发运维 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 16,
+      "source": "A",
+      "path": "usecases/semantic-memory-search.md",
+      "title": "Semantic Memory Search",
+      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/semantic-memory-search.md",
+      "category": "学习知识",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Markdown",
+          "Embedding/RAG",
+          "向量检索",
+          "定时归档"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 学习知识 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 17,
+      "source": "A",
+      "path": "usecases/todoist-task-manager.md",
+      "title": "Todoist Task Manager: Agent Task Visibility",
+      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/todoist-task-manager.md",
+      "category": "效率自动化",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Python",
+          "Webhook",
+          "任务调度",
+          "通知渠道"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 效率自动化 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 18,
+      "source": "B",
+      "path": "usecases/02-olympics-daily-briefing.md",
+      "title": "Olympics Daily Briefing",
+      "url": "https://github.com/EvoLinkAI/awesome-openclaw-usecases-moltbook/blob/main/usecases/02-olympics-daily-briefing.md",
+      "category": "效率自动化",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Python",
+          "Webhook",
+          "任务调度",
+          "通知渠道"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 效率自动化 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 19,
+      "source": "B",
+      "path": "usecases/04-three-tier-memory-system.md",
+      "title": "Three-Tier Memory System",
+      "url": "https://github.com/EvoLinkAI/awesome-openclaw-usecases-moltbook/blob/main/usecases/04-three-tier-memory-system.md",
+      "category": "学习知识",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Markdown",
+          "Embedding/RAG",
+          "向量检索",
+          "定时归档"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 学习知识 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    },
+    {
+      "rank": 20,
+      "source": "B",
+      "path": "usecases/06-trading-bot-monitor.md",
+      "title": "Trading Bot Monitor",
+      "url": "https://github.com/EvoLinkAI/awesome-openclaw-usecases-moltbook/blob/main/usecases/06-trading-bot-monitor.md",
+      "category": "开发运维",
+      "security_risk": "low",
+      "source_confidence": 82,
+      "reproducibility_score": 78,
+      "ranking_score": 80.2,
+      "quickstart": {
+        "difficulty": "easy",
+        "estimated_minutes": 25,
+        "recommended_stack": [
+          "Bash",
+          "Python",
+          "Cron",
+          "日志监控"
+        ],
+        "preflight": [
+          "阅读并确认上游用例范围与授权要求",
+          "在隔离目录创建实验分支或临时项目",
+          "记录目标产出与成功判定标准"
+        ],
+        "steps": [
+          "打开上游链接，提取输入、输出和触发条件",
+          "按分类 开发运维 搭建最小可运行版本",
+          "先打通单次执行，再补调度、通知或集成接口",
+          "将参数与密钥改为环境变量，并增加失败重试与错误日志"
+        ],
+        "verification": [
+          "至少跑通 1 次端到端流程并保存输出样例",
+          "验证异常路径：缺参数、超时、上游失败",
+          "确认输出与目标一致，并记录可复现命令"
+        ],
+        "rollback": [
+          "暂停该自动化任务的定时触发",
+          "停用临时密钥并清理缓存数据",
+          "回退到手工流程并保留排障日志"
+        ]
+      }
+    }
+  ]
+}
